@@ -11,6 +11,11 @@
 *.mdx
 !/README.md
 docs/
+# README screenshots are project assets; the rest of docs/ stays ignored
+!docs/
+docs/*
+!docs/screenshots/
+!docs/screenshots/*.png
 notes/
 plan/
 plans/
