@@ -20,9 +20,6 @@
 
 </div>
 
-> [!NOTE]
-> **Screenshots.** The product images in this README are locally captured screenshots stored in `docs/screenshots/` (1600×1000 desktop viewport at 2× density, unless noted). More screens are in [Website UI & screenshots](#screenshots).
-
 **HeatShift** answers one narrow question really well: *given the hours I actually have, when is the least hot time to do this outdoor task?* Pick a place, a task length, and an available window; HeatShift compares every feasible start hour by hourly **apparent (“feels-like”) temperature**, then shows the coolest contiguous block next to the one you planned.
 
 Built for delivery riders, construction and municipal crews, students, sports teams, gardeners, and event volunteers — anyone whose schedule has some flexibility but whose heat exposure is real.
